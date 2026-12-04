@@ -86,11 +86,10 @@ python main.py
 | 4         | README, `requirements.txt`, testing on a fresh clone, demo practice    | Everyone |
 
 ## Risks
+| What could go wrong                                   | What we will do about it                                                              |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| We run out of time                                    | Cut the ghost first. Three agents and a scoreboard already make a complete project    |
+| The A\* agent is too hard to finish                   | Keep it simple: Manhattan distance and nearest coin, with no ghost avoidance at first |
+| Pygame does not install or run on a teammate's laptop | Test `pip install -r requirements.txt` early, and keep a text-mode scoreboard as a backup |
+| Merge conflicts in `PROPOSAL.md`                      | Each of us edits only our own section, and pulls from `main` before every edit        |
 
-| What could go wrong                       | What we will do about it                    |
-| ----------------------------------------- | ------------------------------------------- |
-| We run out of time                        | Cut the ghost first. Three agents and a scoreboard                                                   already make a complete project    |
-| The A\* agent is too hard to finish       | Keep it simple: Manhattan distance and nearest coin,                                                 with no ghost avoidance at first |
-| Pygame does not install or run on a       | Test `pip install -r requirements.txt` early, and
-teammate's laptop                              keep a text-mode scoreboard as a backup |
-| Merge conflicts in `PROPOSAL.md`          | Each of us edits only our own section, and pulls from                                               `main` before every edit        |
